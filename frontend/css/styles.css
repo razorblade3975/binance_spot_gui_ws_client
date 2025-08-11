@@ -1,0 +1,215 @@
+:root {
+    --bg-primary: #f8f9fa;
+    --bg-secondary: #ffffff;
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+    --border-color: #dee2e6;
+}
+
+body.dark-theme {
+    --bg-primary: #1a1a1a;
+    --bg-secondary: #2d2d2d;
+    --text-primary: #e9ecef;
+    --text-secondary: #adb5bd;
+    --border-color: #495057;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.card-header {
+    background-color: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.table {
+    color: var(--text-primary);
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+body.dark-theme .table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.form-control, .form-select {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+body.dark-theme .nav-tabs .nav-link {
+    color: var(--text-secondary);
+}
+
+body.dark-theme .nav-tabs .nav-link.active {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border-color: var(--border-color) var(--border-color) var(--bg-secondary);
+}
+
+#connectionStatus {
+    transition: all 0.3s ease;
+}
+
+#connectionStatus.bg-success {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.subscription-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+    background-color: var(--bg-primary);
+    border-radius: 0.25rem;
+    transition: all 0.2s ease;
+}
+
+.subscription-item:hover {
+    transform: translateX(5px);
+}
+
+.data-row {
+    font-family: 'Courier New', monospace;
+    font-size: 0.85rem;
+}
+
+.data-row.new {
+    animation: fadeIn 0.3s ease;
+    background-color: rgba(40, 167, 69, 0.1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.json-viewer {
+    font-family: 'Courier New', monospace;
+    font-size: 0.85rem;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.history-item {
+    border-left: 3px solid #007bff;
+    padding-left: 1rem;
+    margin-bottom: 1rem;
+}
+
+.history-item.response {
+    border-left-color: #28a745;
+}
+
+.history-item.error {
+    border-left-color: #dc3545;
+}
+
+#requestEditor, #responseEditor {
+    font-family: 'Courier New', monospace;
+    min-height: 300px;
+}
+
+.stream-badge {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    margin: 0.125rem;
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.stream-badge.trade {
+    background-color: #007bff;
+    color: white;
+}
+
+.stream-badge.kline {
+    background-color: #28a745;
+    color: white;
+}
+
+.stream-badge.ticker {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.stream-badge.depth {
+    background-color: #6c757d;
+    color: white;
+}
+
+.stats-card {
+    border-left: 4px solid #007bff;
+}
+
+.stats-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #007bff;
+}
+
+body.dark-theme .CodeMirror {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+.tooltip-custom {
+    font-size: 0.75rem;
+}
+
+.spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+    border-width: 0.2em;
+}
+
+@media (max-width: 768px) {
+    .col-md-3, .col-md-9 {
+        padding: 0.5rem;
+    }
+    
+    .card {
+        margin-bottom: 1rem;
+    }
+}
